@@ -1,1 +1,84 @@
 /* Сюди додавай стилі частинки Footer */
+
+.footer-logo {
+  font-family: 'Inter', sans-serif;
+  font-weight: 500;
+  font-size: 20px;
+  letter-spacing: -0.03em;
+  color: #fbfbfb;
+}
+.footer-container {
+  max-width: 1350px;
+  padding: 0 15px;
+  margin: 0 auto;
+}
+.footer-section {
+  padding-top: 30px;
+  padding-bottom: 30px;
+}
+.footer-bg {
+  background-color: #1b414b;
+}
+.footer-cards {
+  display: flex;
+  gap: 4px;
+}
+.footer-cards-item-links {
+  display: flex;
+  font-family: 'Inter', sans-serif;
+  font-weight: 400;
+  font-size: 9px;
+  line-height: 1.3;
+  text-align: center;
+  text-transform: uppercase;
+  color: #fbfbfb;
+  background-color: rgba(251, 251, 251, 0.3);
+  padding: 15px 25px;
+  border-radius: 8px;
+  transition: background-color 250ms ease-in-out;
+}
+.footer-links-display {
+  display: flex;
+  align-items: center;
+  gap: 415px;
+}
+
+.footer-text-bottom {
+  font-family: 'Inter', sans-serif;
+  font-weight: 400;
+  font-size: 32px;
+  line-height: 1;
+  letter-spacing: -0.02em;
+  text-align: center;
+  color: #fbfbfb;
+  margin: 0 auto;
+  max-width: 693px;
+  margin-top: 96px;
+}
+.footer-text-bottom-first,
+.footer-text-bottom-second {
+  font-family: 'Inter', sans-serif;
+  font-weight: 400;
+  font-size: 14px;
+  line-height: 1.18;
+  letter-spacing: 0.03em;
+  text-align: center;
+  color: #b4b7ba;
+  margin-top: 99px;
+}
+.footer-text-bottom-second {
+  transition: color 250ms ease-in-out;
+}
+.footer-bottom-two-texts {
+  display: flex;
+  justify-content: center;
+  gap: 32px;
+}
+.footer-cards-item-links:hover,
+.footer-cards-item-links:focus {
+  background-color: rgba(209, 209, 209, 0.3);
+}
+.footer-text-bottom-second:hover,
+.footer-text-bottom-second:focus {
+  color: #a0a2a5;
+}

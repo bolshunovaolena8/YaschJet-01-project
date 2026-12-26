@@ -1,1 +1,73 @@
 /* Сюди додавай стилі частинки Reviews */
+.reviews-container {
+  max-width: 1350px;
+  padding: 0 15px;
+  margin: 0 auto;
+}
+.reviews-section {
+  padding-top: 180px;
+  padding-bottom: 180px;
+}
+.reviews-bg {
+  background-color: #0e1823;
+}
+.reviews-title {
+  font-family: 'Inter', sans-serif;
+  font-weight: 500;
+  font-size: 48px;
+  line-height: 1;
+  letter-spacing: -0.02em;
+  text-align: center;
+  color: #fbfbfb;
+  max-width: 854px;
+  margin: 0 auto;
+}
+.reviews-description {
+  font-family: 'Inter', sans-serif;
+  font-weight: 400;
+  font-size: 14px;
+  line-height: 1.28571;
+  letter-spacing: -0.02em;
+  text-align: center;
+  color: #b4b7ba;
+  max-width: 571px;
+  margin: 0 auto;
+  margin-top: 25px;
+  margin-bottom: 75px;
+}
+.reviews-cards-item {
+  border: 1px solid #ffffff;
+  width: calc((100% - 52px) / 3);
+  padding: 24px;
+  background-color: #fbfbfb;
+  border-radius: 16px;
+}
+.reviews-cards {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 26px;
+}
+.reviews-card-title {
+  font-family: 'Inter', sans-serif;
+  font-weight: 500;
+  font-size: 18px;
+  line-height: 1.1;
+  letter-spacing: -0.02em;
+  text-align: center;
+  color: #040306;
+}
+.reviews-card-img {
+  display: flex;
+  margin: 0 auto;
+  border: none;
+  border-radius: 50%;
+}
+.reviews-card-description {
+  font-family: 'Inter', sans-serif;
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 1.4;
+  letter-spacing: -0.02em;
+  text-align: center;
+  color: #989899;
+}
